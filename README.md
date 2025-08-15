@@ -40,4 +40,4 @@ This project is a foundational piece for tackling more complex computer vision t
 * **NumPy:** For numerical operations.
 * **Matplotlib:** For visualizing the data and training results.
 ---
-➡️ **[Explore the details of the project]()**
+➡️ **[Explore the details of the project](https://github.com/yeick010/Deep-Learning-Image-Classification/blob/main/Deep_Learning_Fashion.ipynb)**
